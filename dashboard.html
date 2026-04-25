@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Dashboard</h2>
+
+<button onclick="logout()" style="float:right;background:red;">Logout</button>
+
+<h3>Create Group</h3>
+<input id="groupName" placeholder="Group Name">
+<input id="members" placeholder="Members (comma emails)">
+<button onclick="createGroup()">Create</button>
+
+<h3>Groups</h3>
+<ul id="groupList"></ul>
+
+<h3>Add Expense</h3>
+<input id="title" placeholder="Title">
+<input id="amount" placeholder="Amount">
+<input id="groupId" placeholder="Group ID">
+<input id="people" placeholder="Participants (comma emails)">
+<button onclick="addExpense()">Add Expense</button>
+
+<h3>Expenses & Balances</h3>
+<ul id="expenseList"></ul>
+
+<script type="module" src="ui.js"></script>
+</body>
+</html>
